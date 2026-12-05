@@ -3,6 +3,8 @@ import { readRoomFromCloud, writeRoomToCloud } from '@/lib/cloudStore';
 import { isValidRoomCode, normalizeRoomCode } from '@/lib/scheduleUtils';
 import type { RoomData } from '@/types/schedule';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(
   _request: Request,
   context: { params: Promise<{ code: string }> }
